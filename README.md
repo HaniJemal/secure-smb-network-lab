@@ -11,7 +11,7 @@ A hands-on lab that builds and defends a small-business network: a pfSense firew
 ## Architecture
 [Topology](doc/topology.png)
 
-See the full [IP plan](docs/ip-plan.md).
+[IP plan](docs/ip-plan.md).
 
 ## Tools
 pfSense, Ubuntu Server (nginx), WireGuard, Wazuh, Kali Linux, VirtualBox/VMware, Python
