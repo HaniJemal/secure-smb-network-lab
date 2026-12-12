@@ -9,7 +9,7 @@ A hands-on lab that builds and defends a small-business network: a pfSense firew
 - Detect attacks with a SIEM and harden based on the findings
 
 ## Architecture
-![Topology](docs/topology.png)
+![Topology](doc/topology.png)
 
 See the full [IP plan](docs/ip-plan.md).
 
