@@ -2,7 +2,7 @@
 
 A virtual enterprise-style network built in VirtualBox, with a pfSense firewall separating a staff network from a DMZ. The project is built in stages: segmentation and firewall rules first, then hardening and additional zones.
 
-![Topology](docs/topology.png)
+[Topology](doc/topology.png)
 
 ## What it demonstrates
 
@@ -22,7 +22,7 @@ A virtual enterprise-style network built in VirtualBox, with a pfSense firewall 
 | Staff (LAN) | `staff`, 10.0.10.0/24 | 10.0.10.1 | Client-Ubuntu (DHCP, 10.0.10.100+) |
 | DMZ (OPT1) | `dmz`, 10.0.50.0/24 | 10.0.50.1 | nginx web server, 10.0.50.10 (static) |
 
-The full address plan is in [docs/ip-plan.md](docs/ip-plan.md). Design reasoning is in [docs/architecture.md](docs/architecture.md).
+The full address plan is in [docs/ip-plan.md](doc/ip-plan.md). Design reasoning is in [docs/architecture.md](doc/architecture.md).
 
 ## Traffic policy (summary)
 
@@ -33,7 +33,7 @@ The full address plan is in [docs/ip-plan.md](docs/ip-plan.md). Design reasoning
 | DMZ to internet | HTTP and HTTPS from the web server only (package updates) |
 | DNS | Both zones use the pfSense resolver |
 
-The complete rule tables are in [docs/firewall-rules.md](docs/firewall-rules.md).
+The complete rule tables are in [docs/firewall-rules.md](doc/firewall-rules.md).
 
 ## Tools and versions
 
@@ -46,19 +46,19 @@ The complete rule tables are in [docs/firewall-rules.md](docs/firewall-rules.md)
 
 ## Status
 
-Stage 1 (base network, DMZ, firewall rules, testing) is complete. See [docs/limitations-and-roadmap.md](docs/limitations-and-roadmap.md) for known limitations and planned work.
+Stage 1 (base network, DMZ, firewall rules, testing) is complete. See [docs/limitations-and-roadmap.md](doc/limitations-and-roadmap.md) for known limitations and planned work.
 
 ## Documentation
 
 | Document | Contents |
 |---|---|
-| [docs/architecture.md](docs/architecture.md) | Zones, addressing, VM settings, design decisions |
-| [docs/build-guide.md](docs/build-guide.md) | Steps to reproduce the lab |
-| [docs/firewall-rules.md](docs/firewall-rules.md) | Rule sets and the stateful-firewall explanation |
-| [docs/testing.md](docs/testing.md) | Test plan with expected and actual results |
-| [docs/troubleshooting.md](docs/troubleshooting.md) | Problems encountered, causes and fixes |
-| [docs/limitations-and-roadmap.md](docs/limitations-and-roadmap.md) | Known limitations and next steps |
-| [journal/](journal/) | Chronological build notes |
+| [docs/architecture.md](doc/architecture.md) | Zones, addressing, VM settings, design decisions |
+| [docs/build-guide.md](doc/build-guide.md) | Steps to reproduce the lab |
+| [docs/firewall-rules.md](doc/firewall-rules.md) | Rule sets and the stateful-firewall explanation |
+| [docs/testing.md](doc/testing.md) | Test plan with expected and actual results |
+| [docs/troubleshooting.md](doc/troubleshooting.md) | Problems encountered, causes and fixes |
+| [docs/limitations-and-roadmap.md](doc/limitations-and-roadmap.md) | Known limitations and next steps |
+
 
 ## Repository hygiene
 
