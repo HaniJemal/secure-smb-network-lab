@@ -8,9 +8,11 @@ Rules are evaluated top to bottom on the interface where traffic enters, and the
 |---|--------|----------|--------|-------------|------|---------|
 | 1 | Pass | any | any | LAN address | 443, 80 | Anti-lockout rule (default) |
 | 2 | Pass | TCP/UDP | LAN subnets | LAN address | 53 | Client DNS via the pfSense resolver |
-| 3 | Pass | ICMP (any) | LAN subnets | OPT1 subnets | any | Ping into the DMZ for testing |
+| 3 | Pass | ICMP (any) | LAN subnets | 10.0.50.10 | any | Ping into the DMZ for testing |
 | 4 | Pass | TCP | LAN subnets | 10.0.50.10 | 443 | HTTPS to the DMZ web server |
 | 5 | Pass | TCP | LAN subnets | 10.0.50.10 | 80 | HTTP to the DMZ web server |
+
+[Firewall configuration screenshot](screenshots/02-lan-rules.png)
 
 ## OPT1 (`dmz`, 10.0.50.0/24)
 
@@ -22,6 +24,8 @@ Rules are evaluated top to bottom on the interface where traffic enters, and the
 | 4 | Pass | TCP/UDP | 10.0.50.10 | OPT1 address | 53 | DNS via the pfSense resolver |
 
 The block rule sits above every pass rule so that no later allow can override it.
+
+[Firewall configuration screenshot](screenshots/03-dmz-rules.png)
 
 ## Rule design notes
 
