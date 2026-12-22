@@ -18,9 +18,9 @@
 | Test | Expected | Result |
 |---|---|---|
 | Client: `ping 10.0.50.10` | Replies | Pass |
-| Client: open `http://10.0.50.10` in Firefox | Custom page loads | Pass: "DMZ web server, 10.0.50.10 - behind pfSense" |
+| Client: open `http://10.0.50.10` in Firefox | Custom page loads | [Pass: "DMZ web server, 10.0.50.10 - behind pfSense"](screenshots/01-dmz-web-page.png) |
 | Client: connect to 10.0.50.10 on port 22 | Blocked (no rule) | Pass |
-| DMZ server: `ping 10.0.10.100` | Blocked | Pass: 9 packets sent, 0 received, 100% loss |
+| DMZ server: `ping 10.0.10.100` | Blocked | [Pass: 9 packets sent, 0 received, 100% loss](screenshots/04-dmz-to-lan-blocked.png) |
 
 ## Evidence from rule counters
 
